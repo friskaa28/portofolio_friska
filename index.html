@@ -24,8 +24,11 @@
     </head>
 
     <body data-spy="scroll" data-target=".navbar" data-offset="51">
+        <!-- Scroll Progress Bar -->
+        <div class="scroll-progress" id="scrollProgress"></div>
+
         <!-- Nav Bar Start -->
-        <div class="navbar navbar-expand-lg bg-light navbar-light">
+        <div class="navbar navbar-expand-lg bg-light navbar-light fixed-top">
             <div class="container-fluid">
                 <a href="index.html" class="navbar-brand"></a>
                 <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
@@ -38,7 +41,8 @@
                         <a href="#about" class="nav-item nav-link">About</a>
                         <a href="#experience" class="nav-item nav-link">Experience</a>
                         <a href="#portfolio" class="nav-item nav-link">Portofolio</a>
-                        <!-- <a href="#review" class="nav-item nav-link">Testimonials</a> -->
+                        <a href="#collab-hobby" class="nav-item nav-link">Collab &amp; Hobbies</a>
+                        <a href="#review" class="nav-item nav-link">Testimonials</a>
                         <a href="#contact" class="nav-item nav-link">Contact</a>
                     </div>
                 </div>
@@ -48,23 +52,56 @@
 
 
         <!-- Hero Start -->
-        <div class="hero" id="home">
-            <div class="container-fluid">
-                <div class="row align-items-center">
-                    <div class="col-sm-12 col-md-6">
-                        <div class="hero-content">
-                            <div class="hero-text">
-                                <p>I'm</p>
-                                <h1>Friska Andalusia</h1>
-                                <h2></h2>
-                                <div class="typed-text">Software Developer, Product development, IT & Business Enthusiast</div>
-                            </div>
-                            
-                        </div>
+        <div class="hero hero-editorial" id="home">
+            <div class="container">
+                <div class="hero-editorial-card reveal-item">
+                    <div class="hero-top-bar">
+                        <span class="hero-kicker"><i class="fas fa-star-of-life"></i> Think.Dream.Do</span>
                     </div>
-                    <div class="col-sm-12 col-md-6 d-none d-md-block">
-                        <div class="hero-image">
-                            <img src="img/me.png" alt="Hero Image">
+
+                    <div class="hero-editorial-grid">
+                        <div class="hero-left-col">
+                            <h1 class="hero-name-display">Friska<br>Andalusia</h1>
+                            <div class="hero-role-sub">
+                                <div class="typed-text">Software Developer, Product development, IT &amp; Business Enthusiast</div>
+                            </div>
+                            <div class="hero-accent-line"></div>
+                            <span class="hero-mini-label">IS Master's · Dev · UI/UX</span>
+                        </div>
+
+                        <div class="hero-center-col">
+                            <div class="hero-arch-backdrop">
+                                <img src="img/me.png" alt="Friska Andalusia">
+                                <div class="hero-stamp-badge">
+                                    <span>Think</span>
+                                    <span>Dream</span>
+                                    <span>Do</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hero-right-col">
+                            <p class="hero-quote-snippet">
+                                Building systems with <span>clarity &amp; care</span>
+                            </p>
+                            <div class="hero-mini-note">
+                                Web &amp; System Dev · UI/UX · Data Analysis · Startup Mentoring
+                            </div>
+                            <a href="https://drive.google.com/file/d/1N1R9n_mJM5ehjephbA7WM7hI9g85hzjX/view?usp=sharing" class="hero-cta-block">
+                                <span>CHeck My CV</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                                   <div class="theme-toolbar" aria-label="Theme & Appearance Switcher">
+                            <button type="button" class="theme-chip is-active" data-theme="olive">Olive Editorial</button>
+                            <button type="button" class="theme-chip" data-theme="rose">Rose Blush</button>
+                            <button type="button" class="theme-chip" data-theme="slate">Periwinkle</button>
+                            <button type="button" class="mode-toggle-btn" id="modeToggleBtn" aria-label="Toggle Dark/Light Mode">
+                                <i class="fas fa-moon" id="modeToggleIcon"></i>
+                                <span id="modeToggleText">Dark</span>
+                            </button>
+                        </div>
+
                         </div>
                     </div>
                 </div>
@@ -78,22 +115,22 @@
             <div class="container-fluid">
                 <div class="row align-items-center">
                     <div class="col-lg-6">
-                        <div class="about-img">
-                            <img src="img/saha.jpg" alt="Image">
+                        <div class="about-img reveal-left">
+                            <img src="img/run5kapis.jpg" alt="Image">
                         </div>
                     </div>
                     <div class="col-lg-6">
-                        <div class="about-content">
+                        <div class="about-content reveal-right">
                             <div class="section-header text-left">
                                 <p>Learn About Me</p>
-                                <h2>Technology & Business Enthusiast</h2>
+                                <h2>Technology &amp; Business Enthusiast</h2>
                             </div>
                             <div class="about-text">
-                                <p>
+                                <p style="text-align: justify;">
                                     Hello, I'm <b>Friska Andalusia (25)</b> years old, a <b>digital business enthusiast</b> currently pursuing a <b>Master's degree</b> in Information Systems at Telkom University. 
                                     I have been actively involved in over <b>5</b> system development and UX research projects, served as a speaker at various technology forums, and 
                                     trusted as a <b>mentor in startup and business incubation programs.</b> 
-                                    With experience in <b>UX design & programming, project management, and data-driven technologies</b>, 
+                                    With experience in <b>UX design &amp; programming, project management, and data-driven technologies</b>, 
                                     I believe impactful innovation is born from <b>collaboration, creativity, and the courage to keep growing.</b>
                                 </p>
                             </div>
@@ -130,7 +167,7 @@
                                 </div>
                             </div>
                         </div> -->
-                        <br>
+                            <br>
                             <!-- <a class="btn" href="">Learn More</a> -->
                         </div>
                     </div>
@@ -140,29 +177,29 @@
         <!-- About End -->
         
         
-         <!-- Experience Start -->
+        <!-- Experience Start -->
         <div class="experience" id="experience">
             <div class="container">
-                <header class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
+                <header class="section-header text-center wow zoomIn reveal-item" data-wow-delay="0.1s">
                     <p>My Resume</p>
                     <h2>Working Experience</h2>
                 </header>
                 <div class="timeline">
 
-                <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
+                <div class="timeline-item right wow slideInRight reveal-right" data-wow-delay="0.1s">
                         <div class="timeline-text">
                             <div class="timeline-date">Oktober 2024 - Now</div>
-                            <h2>Software Developer</h2>
+                            <h2>Publication Team Data Verification & Request Handling</h2>
                             <h4>Direktorat Penelitian dan Pengabdian Masyarakat Telkom University, Bandung, Jawa Barat (WFO)</h4>
                             <p>
-                                Implement system and database designs from system analysts, perform software functionality, performance and security testing, find and fix bugs or errors in the application and coordinate with the development team
+                               Part of the publication team, responsible for verifying the completeness and validity of faculty publication data to support accreditation and academic publication needs, coordinating cross-unit data requests with internal stakeholders to ensure accuracy, consistency, and compliance with institutional standards. Successfully verified 200+ publication data entries daily and processed data requests averaging over 1,000 rows, ensuring data reliability and timely delivery while optimizing publication data management workflows through an integrated information system approach.
                             </p>
                             <br>
                             <a class="btn" href="https://ppm.telkomuniversity.ac.id/">PPM TEL-U <i class="fa fa-angle-right"></i></a>
                         </div>
                     </div>
 
-                    <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
+                    <div class="timeline-item left wow slideInLeft reveal-left" data-wow-delay="0.1s" data-reveal-delay="80">
                         <div class="timeline-text">
                             <div class="timeline-date">Juli 2023 - Oktober 2023</div>
                             <h2>IT Officer</h2>
@@ -175,7 +212,7 @@
                         </div>
                     </div>
 
-                    <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
+                    <div class="timeline-item right wow slideInRight reveal-right" data-wow-delay="0.1s" data-reveal-delay="120">
                         <div class="timeline-text">
                             <div class="timeline-date">Juni 2023 - Now</div>
                             <h2>People Development</h2>
@@ -188,7 +225,7 @@
                         </div>
                     </div>
 
-                    <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
+                    <div class="timeline-item left wow slideInLeft reveal-left" data-wow-delay="0.1s" data-reveal-delay="160">
                         <div class="timeline-text">
                             <div class="timeline-date">Februari 2023 - Agustus 2023</div>
                             <h2>Product Development</h2>
@@ -201,7 +238,7 @@
                         </div>
                     </div>
 
-                    <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
+                    <div class="timeline-item right wow slideInRight reveal-right" data-wow-delay="0.1s" data-reveal-delay="200">
                         <div class="timeline-text">
                             <div class="timeline-date">September 2022 - Desember 2022</div>
                             <h2>UIX Design</h2>
@@ -214,7 +251,7 @@
                         </div>
                     </div>
 
-                    <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
+                    <div class="timeline-item left wow slideInLeft reveal-left" data-wow-delay="0.1s" data-reveal-delay="240">
                         <div class="timeline-text">
                             <div class="timeline-date">Agustus 2022 - November 2022</div>
                             <h2>UIX Design (Student Trainee)</h2>
@@ -227,10 +264,10 @@
                         </div>
                     </div>
 
-                    <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
+                    <div class="timeline-item right wow slideInRight reveal-right" data-wow-delay="0.1s" data-reveal-delay="280">
                         <div class="timeline-text">
                             <div class="timeline-date">Juli 2021 - Juli 2022</div>
-                            <h2>Head of IT & BackEnd Developer</h2>
+                            <h2>Head of IT &amp; BackEnd Developer</h2>
                             <h4>Ruang Berproses-Jakarta, Indonesia (Remote)</h4>
                             <p>
                                 Doing website testing, tidying up user databases, creating process room admin pages, compiling CRUD data processing
@@ -240,7 +277,7 @@
                         </div>
                     </div>
 
-                    <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
+                    <div class="timeline-item left wow slideInLeft reveal-left" data-wow-delay="0.1s" data-reveal-delay="320">
                         <div class="timeline-text">
                             <div class="timeline-date">Agustus 2021 - Juli 2022</div>
                             <h2>Chief Marketing Officer (CMO)</h2>
@@ -253,7 +290,7 @@
                         </div>
                     </div>
 
-                    <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
+                    <div class="timeline-item right wow slideInRight reveal-right" data-wow-delay="0.1s" data-reveal-delay="360">
                         <div class="timeline-text">
                             <div class="timeline-date">September-Desember 2021</div>
                             <h2>MSIB-Kampus Merdeka</h2>
@@ -265,7 +302,7 @@
                             <a class="btn" href="https://www.instagram.com/progateid/">Progate Indonesia <i class="fa fa-angle-right"></i></a>
                         </div>
                     </div>
-                    <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
+                    <div class="timeline-item left wow slideInLeft reveal-left" data-wow-delay="0.1s" data-reveal-delay="400">
                         <div class="timeline-text">
                             <div class="timeline-date"> Desember 2019- Mei 2020</div>
                             <h2>EX-Chief Executive Officer</h2>
@@ -286,7 +323,7 @@
         <!-- Portfolio Start -->
         <div class="portfolio" id="portfolio">
             <div class="container">
-                <div class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
+                <div class="section-header text-center wow zoomIn reveal-item" data-wow-delay="0.1s">
                     <p>My Portfolio</p>
                     <h2>My Excellent Portfolio</h2>
                 </div>
@@ -302,7 +339,7 @@
                     </div>
                 </div>
                 <div class="row portfolio-container">
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp" data-wow-delay="0.0s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp reveal-item" data-wow-delay="0.0s">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/portof1.png" alt="Image">
@@ -314,7 +351,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp reveal-item" data-wow-delay="0.2s" data-reveal-delay="80">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/porto2.png" alt="Image">
@@ -325,7 +362,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp" data-wow-delay="0.4s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp reveal-item" data-wow-delay="0.4s" data-reveal-delay="160">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/porto3.png" alt="Image">
@@ -338,7 +375,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp" data-wow-delay="0.4s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp reveal-item" data-wow-delay="0.4s" data-reveal-delay="100">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/imajin.png" alt="Image">
@@ -351,7 +388,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp" data-wow-delay="1s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp reveal-item" data-wow-delay="1s" data-reveal-delay="160">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/dcreativ.png" alt="Image">
@@ -363,19 +400,19 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp" data-wow-delay="0.6s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp reveal-item" data-wow-delay="0.6s" data-reveal-delay="220">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/alcamp.png" alt="Image">
                             </div>
                             <div class="portfolio-text">
-                                <h3 >Alcamp.id</h3>
+                                <h3>Alcamp.id</h3>
                                 <a class="btn" href="img/alcamp.png" data-lightbox="portfolio">+</a>
                                 <a class="btn" hidden href="img/portof5.png" data-lightbox="portfolio"></a>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp" data-wow-delay="0.8s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp reveal-item" data-wow-delay="0.8s" data-reveal-delay="100">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/CALCULATE.png" alt="Image">
@@ -388,7 +425,7 @@
                         </div>
                     </div>
                    
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-3 wow fadeInUp" data-wow-delay="0.8s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-3 wow fadeInUp reveal-item" data-wow-delay="0.8s" data-reveal-delay="160">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/paglowup7.png" alt="Image">
@@ -402,7 +439,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-3 wow fadeInUp" data-wow-delay="0.8s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-3 wow fadeInUp reveal-item" data-wow-delay="0.8s" data-reveal-delay="220">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/siminvest.png" alt="Image">
@@ -414,7 +451,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-3 wow fadeInUp" data-wow-delay="0.8s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-3 wow fadeInUp reveal-item" data-wow-delay="0.8s" data-reveal-delay="100">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/needtrans.png" alt="Image">
@@ -426,7 +463,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-3 wow fadeInUp" data-wow-delay="0.8s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-3 wow fadeInUp reveal-item" data-wow-delay="0.8s" data-reveal-delay="160">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/warm.jpg" alt="Image">
@@ -438,7 +475,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-3 wow fadeInUp" data-wow-delay="0.8s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-3 wow fadeInUp reveal-item" data-wow-delay="0.8s" data-reveal-delay="220">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/surveyin.png" alt="Image">
@@ -453,7 +490,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp" data-wow-delay="1s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp reveal-item" data-wow-delay="1s" data-reveal-delay="100">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/dshop.png" alt="Image">
@@ -465,7 +502,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp" data-wow-delay="1s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp reveal-item" data-wow-delay="1s" data-reveal-delay="160">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/Moduldcreativ.png" alt="Image">
@@ -477,7 +514,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp" data-wow-delay="1s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp reveal-item" data-wow-delay="1s" data-reveal-delay="220">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/godigital.png" alt="Image">
@@ -490,20 +527,20 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp" data-wow-delay="1s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp reveal-item" data-wow-delay="1s" data-reveal-delay="100">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/penggunaan aplikasi.png" alt="Image">
                             </div>
                             <div class="portfolio-text">
-                                <h3>Modul & Mockup D'creativ</h3>
+                                <h3>Modul &amp; Mockup D'creativ</h3>
                                 <a class="btn" href="img/penggunaan aplikasi.png" data-lightbox="portfolio">+</a>
                                 <a class="btn" hidden href="img/mockupdc.png" data-lightbox="portfolio"></a>
                             </div>
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp" data-wow-delay="1s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp reveal-item" data-wow-delay="1s" data-reveal-delay="160">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/banner1.png" alt="Image">
@@ -517,7 +554,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp" data-wow-delay="1s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp reveal-item" data-wow-delay="1s" data-reveal-delay="220">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/poster.png" alt="Image">
@@ -529,7 +566,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-4 wow fadeInUp" data-wow-delay="1s">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-4 wow fadeInUp reveal-item" data-wow-delay="1s" data-reveal-delay="100">
                         <div class="portfolio-wrap">
                             <div class="portfolio-img">
                                 <img src="img/heartprediction.png" alt="Image">
@@ -541,88 +578,162 @@
                         </div>
                     </div>
                 
+
+                <div class="col-12 portfolio-expand-wrap" id="portfolioExpandWrap">
+                    <button type="button" class="portfolio-expand-btn" id="togglePortfolioAll">
+                        Lihat Semua Portofolio (19)
+                    </button>
+                </div>
+                
+                 <div class="col-12 portfolio-expand-wrap" id="portfolioExpandWrap">
+
                 </div>
             </div>
         </div>
         <!-- Portfolio End -->
-        
+
+
+        <!-- Open Collab & Run Buddy Start -->
+        <div class="collab-hobby-section" id="collab-hobby">
+            <div class="container">
+                <div class="section-header text-center wow fadeInUp reveal-item" data-wow-delay="0.1s">
+                    <p>Open Collab &amp; Hobbies</p>
+                    <h2>Open Projects &amp; Run Buddy</h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6 mb-4 mb-lg-0 reveal-left">
+                        <div class="info-box-card">
+                            <span class="info-tag">Open Collaboration &amp; Project</span>
+                            <h3>Kolaborasi &amp; Proyek Sesuai Keahlian</h3>
+                            <p>
+                                Terbuka untuk proyek pengembangan web/sistem, perancangan UI/UX, desain grafis &amp; modul, data analysis, serta diskusi/mentoring.
+                            </p>
+                            <div class="tag-list">
+                                <span>Web &amp; System Dev</span>
+                                <span>UI/UX Design</span>
+                                <span>Graphic Design</span>
+                                <span>Data Analysis</span>
+                                <span>Mentoring &amp; Speaker</span>
+                            </div>
+                            <a href="https://www.linkedin.com/in/friskalusy" target="_blank" class="btn-coral-pill">
+                                Ajak Kolaborasi <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 reveal-right" data-reveal-delay="120">
+                        <div class="info-box-card run-card">
+                            <span class="info-tag">Hobbies &amp; Olahraga Bareng</span>
+                            <h3>Lari, Olahraga &amp; Kreasi Santai</h3>
+                            <p>
+                                Senang lari, olahraga untuk jaga stamina (Gym, renang). Yuk olahraga atau lari bareng!
+                            </p>
+                            <div class="tag-list">
+                                <span>Running Buddy</span>
+                                <span>5K &amp; Workout</span>
+                                <span>Creative &amp; Music</span>
+                            </div>
+                            <a href="https://www.instagram.com/friskandls_/" target="_blank" class="btn-olive-pill">
+                                Yuk Olahraga Bareng <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Open Collab & Run Buddy End -->
         
         
         <!-- Testimonial Start -->
         <div class="testimonial wow fadeInUp" data-wow-delay="0.1s" id="review">
             <div class="container">
-                <div class="testimonial-icon">
-                    <i class="fa fa-quote-left"></i>
+                <div class="section-header text-center reveal-item">
+                    <p>Testimonials</p>
+                    <h2>What Clients &amp; Collaborators Say</h2>
                 </div>
-                <div class="owl-carousel testimonials-carousel">
-                    <div class="testimonial-item">
-                        <div class="testimonial-img">
-                            <img src="img/denisa.jpg" alt="Image">
+
+                <div class="client-simple-grid reveal-item">
+                    <div class="client-simple-card">
+                        <div class="client-simple-avatar">
+                            <img src="img/denisa.jpg" alt="Denisa Arba Sabila">
                         </div>
-                        <div class="testimonial-text">
-                            <p>
+                        <div class="client-simple-bubble">
+                            <p class="client-simple-quote">
                                 Friska, a cheerful, tech-savvy, and talented kind of person. She does know plenty of tools for designing and know how to make a friendly working climate. It's really nice working with her!
                             </p>
-                            <h3>Denisa Arba Sabila</h3>
-                            <h4>Marketing Enthusiast</h4>
-                         
-                        </div>
-                    </div>
-
-                    <div class="testimonial-item">
-                        <div class="testimonial-img">
-                            <img src="img/putri.jpg" alt="Image">
-                        </div>
-                        <div class="testimonial-text">
-                            <p>
-                                “It's a pleasure to work with Friska. She has good problem solving and communication skill. I would love to work with her again in the future!”
+                            <p class="client-simple-author">
+                                - Denisa Arba Sabila
+                                <span class="client-simple-role">Marketing Enthusiast</span>
                             </p>
-                            <h3> Putri Ainur Fitri </h3>
-                            <h4> Quality Assurance</h4>
                         </div>
                     </div>
 
-                    <div class="testimonial-item">
-                        <div class="testimonial-img">
-                            <img src="img/ega.jpg" alt="Image">
+                    <div class="client-simple-card">
+                        <div class="client-simple-avatar">
+                            <img src="img/putri.jpg" alt="Putri Ainur Fitri">
                         </div>
-                        <div class="testimonial-text">
-                            <p>
-                                Friska is a responsible leader, easy to direct her subordinates, sociable, and competent in her field. she is able to organize activities and is a multitalented person.
+                        <div class="client-simple-bubble">
+                            <p class="client-simple-quote">
+                                It's a pleasure to work with Friska. She has good problem solving and communication skill. I would love to work with her again in the future!
                             </p>
-                            <h3>Ega Almira</h3>
-                            <h4> IT Specialist </h4>
-                         
+                            <p class="client-simple-author">
+                                - Putri Ainur Fitri
+                                <span class="client-simple-role">Quality Assurance</span>
+                            </p>
                         </div>
                     </div>
 
-                    <div class="testimonial-item">
-                        <div class="testimonial-img">
-                            <img src="img/bbb.jpg" alt="Image">
+                    <div class="client-simple-card">
+                        <div class="client-simple-avatar">
+                            <img src="img/ega.jpg" alt="Ega Almira">
                         </div>
-                        <div class="testimonial-text">
-                            <p>
+                        <div class="client-simple-bubble">
+                            <p class="client-simple-quote">
+                                Friska is a responsible leader, easy to direct her subordinates, sociable, and competent in her field. She is able to organize activities and is a multitalented person.
+                            </p>
+                            <p class="client-simple-author">
+                                - Ega Almira
+                                <span class="client-simple-role">IT Specialist</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="client-simple-card">
+                        <div class="client-simple-avatar">
+                            <img src="img/bbb.jpg" alt="Dwi Novita Febriyanti">
+                        </div>
+                        <div class="client-simple-bubble">
+                            <p class="client-simple-quote">
                                 Friska, she is very passionate and cheerful person. She has really good taste in design, and has a good communication skill. I'm so glad that I can work together with Friska.
                             </p>
-                            <h3>Dwi Novita Febriyanti</h3>
-                            <h4>Sosial Media Specialist</h4>
-                         
-                        </div>
-                    </div> 
-
-                    <div class="testimonial-item">
-                        <div class="testimonial-img">
-                            <img src="img/talitha.jpeg" alt="Image">
-                        </div>
-                        <div class="testimonial-text">
-                            <p>
-                                "I have worked with Friska for almost 2 years. She is a very multitalented person, she has good communication and leadership skills. She is also a very professional person and good at time management in doing all her work. I really enjoy working with friska!"
+                            <p class="client-simple-author">
+                                - Dwi Novita Febriyanti
+                                <span class="client-simple-role">Social Media Specialist</span>
                             </p>
-                            <h3>Talitha Rizki G.R</h3>
-                            <h4>Product Enthusiast</h4>
                         </div>
                     </div>
-        
+                </div>
+
+                <div class="client-extra-row" id="extraClientTestimonials">
+                    <div class="client-simple-grid">
+                        <div class="client-simple-card">
+                            <div class="client-simple-avatar">
+                                <img src="img/talitha.jpeg" alt="Talitha Rizki G.R">
+                            </div>
+                            <div class="client-simple-bubble">
+                                <p class="client-simple-quote">
+                                    I have worked with Friska for almost 2 years. She is a very multitalented person, she has good communication and leadership skills. She is also a very professional person and good at time management in doing all her work.
+                                </p>
+                                <p class="client-simple-author">
+                                    - Talitha Rizki G.R
+                                    <span class="client-simple-role">Product Enthusiast</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-more-toggle-wrap">
+                    <button type="button" class="client-more-btn" id="toggleMoreClients">Lihat Testimoni Lainnya (1)</button>
                 </div>
             </div>
         </div>
@@ -631,12 +742,12 @@
         <!-- Blog Start -->
         <div class="blog" id="blog">
             <div class="container">
-                <div class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
+                <div class="section-header text-center wow zoomIn reveal-item" data-wow-delay="0.1s">
                     <p>Get In Touch With Me</p>
                 
                 </div>
                 <div class="row">
-                    <div class="col-lg-6">
+                    <div class="col-lg-6 mb-4 mb-lg-0 reveal-left">
                         <div class="blog-item wow fadeInUp" data-wow-delay="0.1s">
                             <div class="blog-img">
                                 <img src="img/linkedin.png" alt="Blog">
@@ -648,11 +759,11 @@
                                 <p>
                                     I have gone through many trips and some interesting experiences I share here
                                 </p>
-                                <a class="btn" href="https://drive.google.com/file/d/1N1R9n_mJM5ehjephbA7WM7hI9g85hzjX/view?usp=sharing">Download My CV</i><i class="fa fa-angle-right"></i></a>
+                                <a class="btn" href="https://www.linkedin.com/in/friskalusy">Check My LinkedIn <i class="fa fa-angle-right"> </i></a>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6">
+                    <div class="col-lg-6 reveal-right" data-reveal-delay="120">
                         <div class="blog-item wow fadeInUp" data-wow-delay="0.3s">
                             <div class="blog-img">
                                 <img src="img/github.png" alt="Blog">
@@ -676,12 +787,12 @@
 
 
         <!-- Footer Start -->
-        <div class="footer wow fadeIn" data-wow-delay="0.3s"id="contact"> 
+        <div class="footer wow fadeIn" data-wow-delay="0.3s" id="contact"> 
             <div class="container-fluid">
                 <div class="container">
                     <div class="footer-info">
                         <h2>Friska Andalusia</h2>
-                        <h3>Pringsewu, Lampung, Indonesia</h3>
+                        <h3>Bandung, Indonesia</h3>
                     
                         <div class="footer-social">
                             <a href="https://www.youtube.com/channel/UCSjN2ZQW6Zw0cdv1UQ4VNEg"><i class="fab fa-youtube"></i></a>
@@ -691,11 +802,10 @@
                             <a href="https://scholar.google.com/citations?user=q9SjSyQAAAAJ&hl=id&oi=ao" target="_blank"><i class="fas fa-bolt"></i></a>
                         </div>
                         <div class="container copyright">
-                            <p> <a href="#">Think.Dream.Do</a> All Right Reserved 2021</a></p>
+                            <p> All Right Reserved 2026. <a href="#">Made With🩷</a> </p>
                         </div>
                     </div>
                 </div>
-                
             </div>
         </div>
         <!-- Footer End -->
